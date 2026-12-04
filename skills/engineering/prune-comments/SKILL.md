@@ -21,7 +21,7 @@ Remove:
 - Section banners and dividers
 - Doc comments that only repeat the signature, unless the project generates API docs or lints for them
 
-Never touch tool directives (`// swiftlint:disable`, `# noqa`, `// @ts-expect-error`, `#pragma`), license headers or generated files. Comments the user names to keep stay verbatim.
+Never touch tool directives (`// swiftlint:disable`, `# noqa`, `// @ts-expect-error`, `#pragma`), license headers or generated files. Comments the user names to keep stay verbatim. If the user asks to remove all (inline) comments, skip the keep-test and remove every comment in scope except these; list removed comments that held a why, constraint or quirk so that information can move to the PR/MR or commit body.
 
 Shorten a useful but wordy comment to one line instead of deleting it. A comment that contradicts the code: fix or remove it and report it. Information that belongs in the PR/MR description or commit body: report it, don't keep it in code.
 
