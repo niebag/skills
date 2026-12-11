@@ -17,6 +17,8 @@ Per finding, read the current code first. The diff may have moved on since the c
 - **Skip:** already fixed, outdated, wrong, or out of scope. One-line reason.
 - **Ask:** a behaviour or product decision, or two findings that contradict each other.
 
+Severity is not a reason to skip. Valid nits, suggestions and non-blocking findings get fixed too, unless the user limits the scope (e.g. "only blockers").
+
 A decision the user already gave ("keep as is", "ignore the bot on these files") wins over the finding. If the same issue appears elsewhere in the change, fix it there too and say where.
 
 Validate with the narrowest check that covers the touched code: the affected tests, the type check or build of that module, the linter on changed files. Never run the full suite unless asked.
